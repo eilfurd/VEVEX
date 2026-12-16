@@ -1,4 +1,2 @@
 ./vendor/ubuntu/mlx-2.2-py3-none-any.whl
 numpy
-numba
-Image
