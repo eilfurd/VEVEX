@@ -1,5 +1,8 @@
+from platform.application import Application
+
 def main():
-    print("hello world")
+    app = Application(720, 720, "VEVEX")
+    app.run()
 
 if __name__ == "__main__":
     main()
