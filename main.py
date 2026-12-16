@@ -1,4 +1,4 @@
-from platform.application import Application
+from core.application import Application
 
 def main():
     app = Application(720, 720, "VEVEX")
